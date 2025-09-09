@@ -7,7 +7,7 @@ public abstract class AbsP {
 		System.out.println("Menon");
 	}
 	
-	public abstract void print();
+	public abstract  void print();
 	
 	
 
